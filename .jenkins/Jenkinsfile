@@ -21,7 +21,7 @@ switch(BRANCH_NAME) {
     MONITOR_ID = '8888888888888'
     src_domain="wpblog.onlyoffice.com"
     public_static_url="https://static-blog.onlyoffice.com"
-    next_public_main_site_base_domain="https://onlyoffice.com"
+    next_public_main_site_base_domain="https://www.onlyoffice.com"
     next_public_site_url="https://www.onlyoffice.com"
     break
   default:
